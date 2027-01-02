@@ -1,0 +1,195 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
+
+android {
+    namespace "com.android.glassui.qs"
+    compileSdkVersion 37
+
+    defaultConfig {
+        applicationId 'com.android.glassui.qs'
+        minSdkVersion 33
+        //noinspection ExpiringTargetSdkVersion,ExpiredTargetSdkVersion
+        targetSdkVersion 34
+        versionCode 450
+        versionName "4.5"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    signingConfigs {
+        release {
+            storeFile file('release.jks')
+            storePassword 'glassqs'
+            keyAlias 'glassqs'
+            keyPassword 'glassqs'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            signingConfig signingConfigs.release
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lintOptions {
+        abortOnError false
+    }
+
+    buildFeatures {
+        compose = true
+        buildConfig = false
+    }
+
+    packaging {
+        resources {
+            excludes += '/META-INF/{AL2.0,LGPL2.1}'
+            excludes += 'META-INF/kotlinx_coroutines_core.version'
+        }
+    }
+}
+
+def runtimeSources = [
+    file('libs/glassui-classes.dex.jar'),
+    file('libs/glassui-classes2-nor8tag.jar'),
+    file('libs/glassui-classes3.dex.jar')
+]
+def runtimeClassJars = runtimeSources.collect { src ->
+    layout.buildDirectory.file("generated/runtime/${src.name}")
+}
+
+dependencies {
+    implementation files(runtimeClassJars)
+
+    compileOnly 'io.github.libxposed:api:102.0.0'
+    compileOnly files('libs/xposed-api-82.jar')
+
+    implementation platform('androidx.compose:compose-bom:2025.04.01')
+    implementation 'androidx.activity:activity-compose:1.10.1'
+    implementation 'androidx.compose.foundation:foundation'
+    implementation 'androidx.compose.material3:material3'
+    implementation 'androidx.compose.ui:ui'
+    implementation 'androidx.compose.ui:ui-graphics'
+    implementation 'androidx.compose.material:material-icons-extended'
+    implementation 'androidx.core:core-ktx:1.15.0'
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.8.7'
+    implementation 'io.github.kyant0:backdrop:2.0.1'
+    implementation 'io.github.kyant0:shapes:1.2.1'
+}
+
+def asmPatcher = configurations.create('asmPatcher')
+dependencies.add(asmPatcher.name, 'org.ow2.asm:asm:9.7.1')
+dependencies.add(asmPatcher.name, 'org.ow2.asm:asm-tree:9.7.1')
+def patcherClasses = layout.buildDirectory.dir('generated/feature-stripper/classes')
+def helperClasses = layout.buildDirectory.dir('generated/feature-stripper/helpers')
+def sdkRoot = System.getenv('ANDROID_HOME') ?: System.getenv('ANDROID_SDK_ROOT') ?: "${System.getProperty('user.home')}/android-sdk"
+def androidJar = file("${sdkRoot}/platforms/android-36/android.jar").exists()
+        ? file("${sdkRoot}/platforms/android-36/android.jar")
+        : file("${sdkRoot}/platforms/android-37.0/android.jar")
+
+def xposedApi = configurations.create('xposedApi')
+dependencies.add(xposedApi.name, 'io.github.libxposed:api:102.0.0')
+def xposedApiDir = layout.buildDirectory.dir('generated/xposed-api')
+def extractXposedApi = tasks.register('extractXposedApi', Copy) {
+    from { xposedApi.collect { zipTree(it) } }
+    include 'classes.jar'
+    into xposedApiDir
+}
+
+def replacementClasses = layout.buildDirectory.dir('generated/runtime-replacements/classes')
+def compileRuntimeReplacements = tasks.register('compileRuntimeReplacements', JavaCompile) {
+    dependsOn extractXposedApi
+    source files(
+        file('src/rebuilt/java/dev/colorcc/SideSlide.java'),
+        file('src/rebuilt/java/dev/colorcc/PageSwipe.java'),
+        file('src/rebuilt/java/dev/colorcc/GpuBlur.java'),
+        file('src/rebuilt/java/dev/colorcc/LandscapeHelper.java'),
+        file('src/rebuilt/java/dev/colorcc/HeaderLayoutHelper.java'),
+        file('src/rebuilt/java/dev/colorcc/FreeformLayoutHelper.java'),
+        file('src/rebuilt/java/dev/colorcc/app/CcStore.java'),
+        file('src/rebuilt/java/dev/colorcc/settings/ControlSettings.java'),
+        file('src/rebuilt/java/dev/colorcc/unified/Control.java'),
+        file('src/rebuilt/java/dev/colorcc/unified/WallpaperBlur.java'),
+        file('src/rebuilt/java/dev/colorcc/WideTileTextPopup.java'),
+        file('src/rebuilt/java/dev/colorcc/NotificationFooterClip.java'),
+        file('src/rebuilt/java/dev/colorcc/NotifLayout.java'),
+        file('src/rebuilt/java/dev/colorcc/NotifCards.java'),
+        file('src/rebuilt/java/dev/colorcc/TouchLight.java'),
+        file('src/rebuilt/java/dev/colorcc/GlassEffects.java'),
+        file('src/rebuilt/java/dev/colorcc/Glass.java'),
+        file('src/rebuilt/java/dev/colorcc/Palette.java'),
+        file('src/rebuilt/java/dev/colorcc/unified/FluidMotion.java'),
+        file('src/rebuilt/java/dev/colorcc/feedback/TouchHaptics.java'),
+        file('src/rebuilt/java/dev/colorcc/feedback/NotifSwipeHaptics.java'),
+        file('src/rebuilt/java/dev/colorcc/TileLongPressHelper.java'),
+        file('src/rebuilt/java/dev/colorcc/PanelRuntimePatches.java'),
+        file('src/rebuilt/java/dev/colorcc/unified/Start.java'),
+        file('src/rebuilt/java/dev/colorcc/unified/NotificationBlurFix.java'),
+        file('src/rebuilt/java/dev/colorcc/StatusBarTransitionHelper.java'),
+        file('src/rebuilt/java/dev/colorcc/SheetPopupMotion.java'),
+        file('src/rebuilt/java/dev/colorcc/compat/XC_MethodReplacement.java'),
+        file('src/rebuilt/java/dev/colorcc/compat/XposedHelpers.java'),
+        file('src/rebuilt/java/kr/sampple/glasspanel/hook/GlassModule.java')
+    )
+    classpath = files(runtimeSources) + files(androidJar) + files(xposedApiDir.map { it.file('classes.jar') })
+    sourceCompatibility = '17'
+    targetCompatibility = '17'
+    destinationDirectory.set(replacementClasses)
+    options.encoding = 'UTF-8'
+}
+
+def xposedMetadataJar = tasks.register('xposedMetadataJar', Jar) {
+    from('src/main') {
+        include 'META-INF/xposed/**'
+    }
+    destinationDirectory.set(layout.buildDirectory.dir('generated/xposed-metadata'))
+    archiveFileName.set('xposed-metadata.jar')
+}
+dependencies.add('implementation', files(xposedMetadataJar.flatMap { it.archiveFile }).builtBy(xposedMetadataJar))
+
+def compileFeatureStripper = tasks.register('compileFeatureStripper', JavaCompile) {
+    source file('../../tools/RemoveGlassFoldersAndDynamicIsland.java')
+    classpath = asmPatcher
+    sourceCompatibility = '17'
+    targetCompatibility = '17'
+    destinationDirectory.set(patcherClasses)
+    options.encoding = 'UTF-8'
+}
+def stripRemovedFeatures = tasks.register('stripRemovedFeatures', JavaExec) {
+    dependsOn compileFeatureStripper, compileRuntimeReplacements
+    classpath = files(patcherClasses) + asmPatcher
+    mainClass = 'RemoveGlassFoldersAndDynamicIsland'
+    doFirst {
+        args(replacementClasses.get().asFile.absolutePath)
+        runtimeSources.eachWithIndex { src, i ->
+            def out = runtimeClassJars[i].get().asFile
+            out.parentFile.mkdirs()
+            java.nio.file.Files.copy(src.toPath(), out.toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+            args(out.absolutePath)
+        }
+    }
+}
+tasks.named('preBuild').configure { dependsOn stripRemovedFeatures }
+
+def compileSamplingStub = tasks.register('compileSamplingStub', JavaCompile) {
+    source file('src/stubs/android/view/CompositionSamplingListener.java')
+    classpath = files(androidJar)
+    sourceCompatibility = '17'
+    targetCompatibility = '17'
+    destinationDirectory.set(layout.buildDirectory.dir('generated/stubs/composition-sampling/classes'))
+    options.encoding = 'UTF-8'
+}
+def samplingStubJar = tasks.register('samplingStubJar', Jar) {
+    from(compileSamplingStub.flatMap { it.destinationDirectory })
+    destinationDirectory.set(layout.buildDirectory.dir('generated/stubs/composition-sampling'))
+    archiveFileName.set('composition-sampling-stubs.jar')
+}
+dependencies.add('compileOnly', files(samplingStubJar.flatMap { it.archiveFile }).builtBy(samplingStubJar))

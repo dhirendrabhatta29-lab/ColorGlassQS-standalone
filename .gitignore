@@ -1,0 +1,23 @@
+﻿# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+GlassUI-decompiled/.gradle/
+GlassUI-decompiled/build/
+GlassUI-decompiled/app/build/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Temp inspection dumps & OS/IDE artifacts
+colorqs_*.txt
+.idea/
+.kotlin/
+GlassUI-decompiled/.kotlin/
+*.iml
+.DS_Store
+Thumbs.db

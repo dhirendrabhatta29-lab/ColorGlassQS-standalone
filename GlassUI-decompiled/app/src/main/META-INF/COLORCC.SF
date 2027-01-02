@@ -1,0 +1,227 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: E4RkzZDLdYPRSz59xu/skjcWCn9Eep1kKJDU7lbtd0Q=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: Y4c6eymBda47FvqVlwUNIOmvfnxHt2ibO9hImUv8KnI=
+
+Name: META-INF/xposed/java_init.list
+SHA-256-Digest: HWbZtkcpS/5v9ZiDuW3A1/ed+euk8Cq6jd/rKoigKkU=
+
+Name: META-INF/xposed/module.prop
+SHA-256-Digest: mAfcbWjrS/GE8qZYEhkpiAe/bTdpO1xjdOTSJDbqFmw=
+
+Name: META-INF/xposed/scope.list
+SHA-256-Digest: EwRoOV2IL3CpVOtUZ49EjUNO5rYuxmKayYxY3Buq9IU=
+
+Name: assets/volumeui/ic_volume_alarm_light.json
+SHA-256-Digest: hfjcHW49hVp1BO1Fft/4Bic6TYcrb40fIblXV5/KHWw=
+
+Name: assets/volumeui/ic_volume_alarm_multi_app_light.json
+SHA-256-Digest: RgnACitBG9WwqonBx35kg5Ik80Mvj5lz/QB/OAsxaGU=
+
+Name: assets/volumeui/ic_volume_assistant_light.json
+SHA-256-Digest: 9e6vcbc7U2SaqYGVgHzcQKxN/HeXYJ5xOb/JR0brglk=
+
+Name: assets/volumeui/ic_volume_assistant_mute_light.json
+SHA-256-Digest: vt/qCWoikeTv2sxYqmydD6UCrPW9ZY+oGUh5mhutwaM=
+
+Name: assets/volumeui/ic_volume_assistant_on_light.json
+SHA-256-Digest: vR4K2/WWm2pMmzgdVfVbQQRwjRzmyzvrD4HagJumycM=
+
+Name: assets/volumeui/ic_volume_bt_sco_mute_light.json
+SHA-256-Digest: moo+BP6r9mwIj0tD1U6Sjx4BpavmeIwD7SDfnmwlF1Q=
+
+Name: assets/volumeui/ic_volume_bt_sco_on_light.json
+SHA-256-Digest: 9fbUls8ktm5TPJb7NXFhM8gC8EmVW/KdzClcy5Db8eo=
+
+Name: assets/volumeui/ic_volume_gemini_mute_light.json
+SHA-256-Digest: 6INYK4PbcL+BpS+7yuZt1ul64mKuPT05gTNYWUY5gD4=
+
+Name: assets/volumeui/ic_volume_gemini_on_light.json
+SHA-256-Digest: Pbvy98DRa1dR++/mpxun4PDGPQJX1K0SyfdXXje6dAw=
+
+Name: assets/volumeui/ic_volume_media_bluetooth.json
+SHA-256-Digest: 3I62+4BzdJPHCHGO5gTl8wkB/OHfTbpYGczO5f2KBqI=
+
+Name: assets/volumeui/ic_volume_media_bluetooth_mute.json
+SHA-256-Digest: uDL/r1Edpn8JtNjP1liAQ9Kt0U/E0W5MzfttEsiBbtM=
+
+Name: assets/volumeui/ic_volume_media_grade_0_to_2_light.json
+SHA-256-Digest: jnaftrjUhv6nVD3ZwGFbNwnn5nbCFFdmSGnG3OwvGYQ=
+
+Name: assets/volumeui/ic_volume_media_grade_0_to_3_light.json
+SHA-256-Digest: 1V3JrZIr5ec8I8cMGX6XGiDV4K1Gcz0hLSFQAqrKd48=
+
+Name: assets/volumeui/ic_volume_media_grade_2_to_0_light.json
+SHA-256-Digest: N2r5nFeK7vXdzU7rNSoxNKj2zrcD3H34qA50w2vxrz4=
+
+Name: assets/volumeui/ic_volume_media_grade_3_to_0_light.json
+SHA-256-Digest: NcHNYqDNcv3jffGTrLthXSDbFZKYrybSJjbvkGhSp/E=
+
+Name: assets/volumeui/ic_volume_media_light.json
+SHA-256-Digest: 7WhWvKVwr9iDRBtvDX1Yp1VaEjEm0zVYUTjktuMo7AY=
+
+Name: assets/volumeui/ic_volume_notification_mute_light.json
+SHA-256-Digest: 4fIq0/eFRXA2SZd4v9qCzK9JqgAtYM2OvdnEjhhCO0M=
+
+Name: assets/volumeui/ic_volume_notification_on_light.json
+SHA-256-Digest: Lmv6XQiZh2IFlikQVutTuhiZK+fR1gqPplvSATePalA=
+
+Name: assets/volumeui/ic_volume_odi_caption_disable_light.json
+SHA-256-Digest: FbgdQ0SVafbATU7+gkcrHkjj8+GAFAUdp5KZxvuiI4s=
+
+Name: assets/volumeui/ic_volume_odi_caption_enable_light.json
+SHA-256-Digest: O5I8XIXo/ocmb3MUAEqk9WRvDH3XYWijXBURn0u8ebw=
+
+Name: assets/volumeui/ic_volume_ringer_add_vibrate_light.json
+SHA-256-Digest: IFDhVVgU9FRGMIxuiL2Cj15u7yIWbKN2a3nFy7q1GDM=
+
+Name: assets/volumeui/ic_volume_ringer_mute_light.json
+SHA-256-Digest: Y9oexFq4wkISpgfB+gRr6tNXhvIfkZZWS2wRQVQfqnk=
+
+Name: assets/volumeui/ic_volume_ringer_on_light.json
+SHA-256-Digest: gRtyhVtefFt85qoKFDWXmVYRVPXmJlJB8mG6EQNCZII=
+
+Name: assets/volumeui/ic_volume_ringer_remove_vibrate_light.json
+SHA-256-Digest: 1a6LqCREtwOb4FcwNogu8/g8SF3G+KOOsitpWhrlFjw=
+
+Name: assets/volumeui/ic_volume_ringer_vibrate_mute_light.json
+SHA-256-Digest: 4POHYHTaJYTphxhyJ1QU+/Y8oINDO73Tact+50VSSOY=
+
+Name: assets/volumeui/ic_volume_ringer_vibrate_on_light.json
+SHA-256-Digest: rXl7nTLfsncUDKSE3p3/n725lrK1o+F+e4k9/6A10do=
+
+Name: assets/volumeui/ic_volume_voice_mute_light.json
+SHA-256-Digest: Tx9S0+TrGUKk3EeeQc+Jy4AhM0L+hNRRF3eIK1zTe14=
+
+Name: assets/volumeui/ic_volume_voice_on_light.json
+SHA-256-Digest: 77VhOj2Ye+Sc12FusZMzSmyYLX62KGhAq5HWJJC4Tww=
+
+Name: assets/volumeui/qs_dnd_lottie_active_sep_dual_light.json
+SHA-256-Digest: m/lF59Rb15PPDToD3S9XDTwAvEZPOj2WwPIjWdP+xCU=
+
+Name: assets/volumeui/qs_dnd_lottie_inactive_sep_dual_light.json
+SHA-256-Digest: H5SwGHc9BsUwy9Zk+uAilZokq2LZGq3DamsZq5tUXA0=
+
+Name: assets/volumeui/qs_three_stage_normal_open_lottie.json
+SHA-256-Digest: rkmEZ8VDy8GMyt4QBU+OFw3CgAcp8KdhjlzTIXaDDPM=
+
+Name: assets/volumeui/qs_three_stage_silent_open_lottie.json
+SHA-256-Digest: KGG9ypJcDtT4lp6jO7IWXUtSNp6oHipgXquww8i4SxM=
+
+Name: assets/volumeui/qs_three_stage_vibrate_lottie.json
+SHA-256-Digest: eKEVh3mzyHuh/UGh8A+nhpgSzLn9JzIoa3BbV34QCbQ=
+
+Name: classes.dex
+SHA-256-Digest: x80/SzeJMROEqfHf7pRpKn6CJQN+WFfKjq10xR9O2U8=
+
+Name: classes2.dex
+SHA-256-Digest: QNVPiv3QQhnubcBrmwC1tHPwVQPXvdk8Jorvf69gX1s=
+
+Name: classes3.dex
+SHA-256-Digest: P8oMkLDp3+in16+Uhbpyb7FreuJ4inrqUHmaH8ySYMQ=
+
+Name: res/drawable/$ic_suite__0.xml
+SHA-256-Digest: s2FnsUbYtDRGzTxes+VtV2xtJi0zS+uXvwNEO+Pvp+U=
+
+Name: res/drawable/ic_alarm.xml
+SHA-256-Digest: 44z5K9+zsoTvjH1sqJyRuBQ0XKXzkZ+ierfW4U8IulA=
+
+Name: res/drawable/ic_bell.xml
+SHA-256-Digest: bTcwEEGzkyzfdsk/vwD/9aQR8HLfkT64P7gVX7sI/yc=
+
+Name: res/drawable/ic_bell_off.xml
+SHA-256-Digest: o0O2ZDryRPaloNiiYePoxua2sJYQfOCDgmfTmGeiFes=
+
+Name: res/drawable/ic_bluetooth.xml
+SHA-256-Digest: eQpYAnDHMhQuleu18FMMs1prOhJxmNKu3SUpeqxxf54=
+
+Name: res/drawable/ic_call.xml
+SHA-256-Digest: PqqJDtw7/Whwmkt/CHSkmQXfCX3pd8v7JsYpHM6iJoc=
+
+Name: res/drawable/ic_cast.xml
+SHA-256-Digest: vkmpWeDSYIDDUgyP0lGGlXgpyeMnTuEENryru/+2I2Q=
+
+Name: res/drawable/ic_glassui_mono.xml
+SHA-256-Digest: YxJEbFsfMfKNvkbrfSkVt/VvFJviLoRUfWU+E0YGJH4=
+
+Name: res/drawable/ic_headphones.xml
+SHA-256-Digest: NWHqCzjXIZRHuxBsGVat5jMrKu9NmuB2Ab+ao0d1qm0=
+
+Name: res/drawable/ic_launcher.xml
+SHA-256-Digest: dLk6DGyVXAbPm5AjM57nDhC8u5eYH0H88bItWmsWCvA=
+
+Name: res/drawable/ic_moon.xml
+SHA-256-Digest: kkZ3AAAwXUBYWW6cb4EnJVUgXe9BcjekvM74Ge6Gbn0=
+
+Name: res/drawable/ic_notif.xml
+SHA-256-Digest: TteG2yelOPM8NUha46Q9HKwm0PVqWlflem0bdFeb34Q=
+
+Name: res/drawable/ic_notif_vibrate.xml
+SHA-256-Digest: lTUEr3fPRJDreO2lxXbPMa/bxtrH/vzLtxrrzZ+QSx0=
+
+Name: res/drawable/ic_ring.xml
+SHA-256-Digest: t+CB8/nibPNDR/a4raMg9ZNCNZ7HRhfyUhRC1XL7Cyw=
+
+Name: res/drawable/ic_ring_off.xml
+SHA-256-Digest: ykXlEcvCbTbya07NKi1zuuYbskX5jnXepnldRT1LPxE=
+
+Name: res/drawable/ic_speaker0.xml
+SHA-256-Digest: z4ZuXpXqLihe2g10oZTKNJKS/SS/Vc9LWAJp5X9FtRY=
+
+Name: res/drawable/ic_speaker1.xml
+SHA-256-Digest: 3bUGpD4PtkWJDlGl+CT7OFJvClvwQ1VinG6STbktHR8=
+
+Name: res/drawable/ic_speaker2.xml
+SHA-256-Digest: VoVG2cXh5bZq1JcxE0XpywmpB3GzS7i2lbzrXvABRqU=
+
+Name: res/drawable/ic_speaker3.xml
+SHA-256-Digest: Hu348EYRZJ94+WBOjOl6GUseq/jhGfkw7iPLVMCoKbY=
+
+Name: res/drawable/ic_spk_body.xml
+SHA-256-Digest: s/S44a72JPBHoxbj3YD0X82bcWJ8PYYHbzZwnBKdM7E=
+
+Name: res/drawable/ic_spk_w1.xml
+SHA-256-Digest: 5nfQFtSCjxt+teXCC8EJK+a0QNg62s1AaT7aFKeUJ3Q=
+
+Name: res/drawable/ic_spk_w2.xml
+SHA-256-Digest: kidauJANyXEDM4wKM/k+xVEqPgmHYBcnB0HoHszaLgw=
+
+Name: res/drawable/ic_spk_w3.xml
+SHA-256-Digest: BpB/mr5HWi//pVAjYg9zjDVHkHBHGRKSGDydaqzKf10=
+
+Name: res/drawable/ic_spk_x.xml
+SHA-256-Digest: YVdGEcTklxZGzP9QTkdOL2MUjzmHCD0vm0h9kOyMTJM=
+
+Name: res/drawable/ic_suite.xml
+SHA-256-Digest: AeuPoaeI2mTCoG55UZ20rLqPvzjNCQJw8gh/7diRhzA=
+
+Name: res/drawable/ic_vibrate.xml
+SHA-256-Digest: tiiNjjShBt9TqAB2GmkHiK9U1BvnYhRg2YMF7QJlSts=
+
+Name: res/mipmap-anydpi-v26/ic_glassui.xml
+SHA-256-Digest: EaxbY+yuOoTuWy1+hc3/a0NnKCnsHfyFV2/cv2RNzPk=
+
+Name: res/mipmap-hdpi/ic_glassui_fg.png
+SHA-256-Digest: 4Acwjwi4UBvkeaEQpvA9ZsVCsCnL0SgWiB/4+S2R724=
+
+Name: res/mipmap-mdpi/ic_glassui_fg.png
+SHA-256-Digest: UDuH5VssjjS5D0jAmQ1L/aE/xyAp+bF8cSQ/iSH1h0U=
+
+Name: res/mipmap-xhdpi/ic_glassui_fg.png
+SHA-256-Digest: 35thrGcfdnl0dCWPfzUWQq9KtmCMJbHW8T7WaBA+A3A=
+
+Name: res/mipmap-xxhdpi/ic_glassui_fg.png
+SHA-256-Digest: r56BJbPGSwpxr7uLPxa1QWROVkL4+Z653GbWXtDc5x4=
+
+Name: res/mipmap-xxxhdpi/ic_glassui_fg.png
+SHA-256-Digest: pTKmZ0iQQIWUxR7yv7XGZOdZ36f3gmv1uhzhdDJunCk=
+
+Name: res/xml/locales_config.xml
+SHA-256-Digest: XLQjQjYjMzgxUUhoqF6K+FHtamloDoa0PlXFkUo9AJs=
+
+Name: resources.arsc
+SHA-256-Digest: /n5MHJQP5JNuniK6kVBP5pNmuOSFFPKjhZegWqjCnCY=
+

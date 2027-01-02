@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Toggle pill -->
+    <path android:pathData="M36,26 L44,26 A12,12 0 0,1 56,38 A12,12 0 0,1 44,50 L36,50 A12,12 0 0,1 24,38 A12,12 0 0,1 36,26 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="24"
+                android:startY="26"
+                android:endX="56"
+                android:endY="50"
+                android:startColor="#FF4C6EF5"
+                android:endColor="#FF7048E8" />
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M44,30 A8,8 0 1,0 44,46 A8,8 0 1,0 44,30 Z" />
+
+    <!-- Scalloped cookie tile -->
+    <path android:pathData="M68.25,28.75 L76.75,28.75 A5,5 0 0,1 81.75,33.75 L81.75,42.25 A5,5 0 0,1 76.75,47.25 L68.25,47.25 A5,5 0 0,1 63.25,42.25 L63.25,33.75 A5,5 0 0,1 68.25,28.75 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="63.25"
+                android:startY="28.75"
+                android:endX="81.75"
+                android:endY="47.25"
+                android:startColor="#FFFF5C8A"
+                android:endColor="#FFFF8552" />
+        </aapt:attr>
+    </path>
+    <group
+        android:pivotX="72.5"
+        android:pivotY="38"
+        android:rotation="45">
+        <path android:pathData="M68.25,28.75 L76.75,28.75 A5,5 0 0,1 81.75,33.75 L81.75,42.25 A5,5 0 0,1 76.75,47.25 L68.25,47.25 A5,5 0 0,1 63.25,42.25 L63.25,33.75 A5,5 0 0,1 68.25,28.75 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="63.25"
+                    android:startY="28.75"
+                    android:endX="81.75"
+                    android:endY="47.25"
+                    android:startColor="#FFFF5C8A"
+                    android:endColor="#FFFF8552" />
+            </aapt:attr>
+        </path>
+    </group>
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M72.5,34 A4,4 0 1,0 72.5,42 A4,4 0 1,0 72.5,34 Z" />
+
+    <!-- Slider active track -->
+    <path android:pathData="M36,58 L49,58 A5,5 0 0,1 54,63 L54,77 A5,5 0 0,1 49,82 L36,82 A12,12 0 0,1 24,70 A12,12 0 0,1 36,58 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="24"
+                android:startY="70"
+                android:endX="54"
+                android:endY="70"
+                android:startColor="#FF0CA678"
+                android:endColor="#FF20C997" />
+        </aapt:attr>
+    </path>
+    <!-- Slider handle -->
+    <path
+        android:fillColor="#FF1E1B4B"
+        android:pathData="M60,55 A3,3 0 0,1 63,58 L63,82 A3,3 0 0,1 60,85 A3,3 0 0,1 57,82 L57,58 A3,3 0 0,1 60,55 Z" />
+    <!-- Slider inactive track -->
+    <path
+        android:fillColor="#FFD0D8F8"
+        android:pathData="M71,58 L72,58 A12,12 0 0,1 84,70 A12,12 0 0,1 72,82 L71,82 A5,5 0 0,1 66,77 L66,63 A5,5 0 0,1 71,58 Z" />
+    <path
+        android:fillColor="#FF4C6EF5"
+        android:pathData="M76,67.8 A2.2,2.2 0 1,0 76,72.2 A2.2,2.2 0 1,0 76,67.8 Z" />
+</vector>
